@@ -7,4 +7,4 @@ gemspec
 gem "irb", "1.19.0"
 gem "minitest", "6.1.0"
 gem "rake", "13.4.2"
-gem "rake-compiler", "1.3.3"
+gem "rake-compiler", "1.3.4"
